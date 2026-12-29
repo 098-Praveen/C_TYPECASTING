@@ -7,9 +7,9 @@ conversions are done by the compiler according to predefined rules of c language
 
 AUTOMOATIC TYPE CONVERSION AND TYPE CONVERSION IN ASSIGNMENT:
 
-IN AUTOMATIC WE HAVE TWO CONVERSION ONE IS AUTOMATIC UNARY AND BINARY
+IN AUTOMATIC WE HAVE TWO CONVERSION ONE IS AUTOMATIC UNARY AND BINARY.
 
-AUTOMATIC UNARY IS ALL OPERANDS OF TYPE CHAR AND SHORT ARE CONVERTED TO INT BEFORE ANY OPERATION-- UNARY
+AUTOMATIC UNARY IS ALL OPERANDS OF TYPE CHAR AND SHORT ARE CONVERTED TO INT BEFORE ANY OPERATION-- UNARY.
 
 LONG DOUBLE --- HIGHEST RANK
 
@@ -80,6 +80,44 @@ EXPLICIT TYPE CONVERSIONS:
   (datatype)expression;
 
 HERE DATA TYPE ALONG WITH THE PARANTHESIS IS CALLED THE CAST OPERATOR.
+
+WHY DO WE USE TYPE CASTING?
+
+get accurate results
+avoid data loss
+convert one datatype into another.
+
+WHAT HAPPENS WHEN FLOATA IS CONVERTED TO INT?
+
+decimal part is removed
+
+WHAT IS WIDENING CONVERSION?
+
+converting smaller datatype to bigger datatype
+WHAT IS NARROWING CONVERSION?
+
+converting bigger datatype to samller datatype.
+
+DOES TYPE CASTING PERMANENTLY CHANGE THE VARIABLE DATATYPE?
+
+it changes datatype temporarily for that expression only.
+
+
+#include <stdio.h>
+
+int main() {
+    int a = 5;
+float b = 2;
+
+printf("%f", a / b);
+
+    return 0;
+}
+we can give just b in printf it treated as float
+
+
+
+
 
 
 
