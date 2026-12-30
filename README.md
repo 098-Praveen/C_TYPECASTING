@@ -111,9 +111,9 @@ float b = 2;
 
 printf("%f", a / b);
 
-    return 0;
+return 0;
 }
-we can give just b in printf it treated as float
+we can give just b in printf it treated as float.
 
 
 
